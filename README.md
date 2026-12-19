@@ -143,3 +143,11 @@ A：扩展会自动刷新一次会话 Token 再重试。若仍失败，请刷新
 - **v2.1.0**：可调并发、隐藏下载 UI、自动清除下载记录、日志默认展开、双击单文件下载、文件勾选、完整活跃列表、进度/速度/剩余时间双口径、DNR + 页面直存尝试（仍会被 Chrome 改写 `.apkg`）。
 - **v2.0.0**：重写下载执行层；`chrome.downloads` + 请求头；字节级进度/速度/ETA；逐文件状态；持久化任务与日志；取消/重试/Token 刷新/断点恢复；ZIP 流式进度与增量 CRC。
 - **v1.1.0**：ZIP 打包 + 逐个下载、四层产物扫描（已归档）。
+
+## ⭐ Star History
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Enoogo/workbuddy-artifact-downloader/reposcope/assets/reposcope/star-history-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Enoogo/workbuddy-artifact-downloader/reposcope/assets/reposcope/star-history.svg" />
+  <img alt="Star History Chart" src="https://raw.githubusercontent.com/Enoogo/workbuddy-artifact-downloader/reposcope/assets/reposcope/star-history.svg" />
+</picture>
